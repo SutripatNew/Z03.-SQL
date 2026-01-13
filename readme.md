@@ -29,6 +29,6 @@ python/
 ---
 
 ## 📍 Highlight
-- [Lesson_ETL](1-0-Lesson_ETL.md) 📅 **Last updated:** 2026-01-09
-- [Lesson_Other](1-1-Lesson_Other.md) 📅 **Last updated:** 2026-01-10
+- [Lesson_ETL](1-0-Lesson_ETL.md) 📅 **Last updated:** 2026-01-13
+- [Lesson_Other](1-1-Lesson_Other.md) 📅 **Last updated:** 2026-01-13
 

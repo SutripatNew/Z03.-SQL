@@ -1,4 +1,4 @@
-<img src="picture/SQL-image.png" width="100">
+<img src="picture/SQL-Image.png" width="100">
 
 <br>
 
